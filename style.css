@@ -1,0 +1,336 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	text-decoration:none;
+}
+
+/* header css starts from here */
+
+.header{
+	height:80px;
+	width:100%;
+	
+}
+
+.header .logo{
+	height:100%;
+	width:30%;
+	
+}
+
+.header .logo img{
+	width:18%;
+	margin-left:30px;
+}
+
+.header .cold{
+	height:100%;
+	width:70%;
+	
+}
+
+.header .cold .nav{
+	height:100%;
+	width:100%;
+}
+
+.header .cold .nav .text{
+	width:5%;
+}
+
+.header .cold .nav .text .icon{
+	font-size:26px;
+	color:#004a39;
+}
+
+/* header css ends here */
+
+/* banner css starts from here */
+
+.banner{
+	height:80vh;
+	width:100%;
+}
+
+.banner .banner-img{
+	height:100%;
+	width:50%;
+}
+
+.banner .banner-img img{
+	height:100%;
+	width:100%;
+}
+
+.banner .banner-content{
+	height:100%;
+	width:50%;	background-color:
+	#ffefd8;
+	text-align:center;
+}
+
+.banner .banner-content h1{color:#004a39;
+}
+
+.banner .banner-content p{
+	line-height:25px;
+	margin: 10px 10px;
+}
+
+.banner .banner-content button{
+	padding:15px 30px;
+	background-color:
+	#004a39;
+	color:whitesmoke;
+}
+ 
+ /* banner css ends here */
+ 
+/* marketing css starts from here */
+
+.markting{
+	height:400px;
+	width:100%;
+	background-color:#004a39;
+	color:whitesmoke;
+	text-align:center;
+}
+
+.markting .markting-data{
+	height:100px;
+	width:100%;
+}
+
+.markting .markting-data img{
+	width:5%;
+}
+
+.markting .markting-data h2{
+	font-size:40px;
+}
+
+.markting .markting-data p{
+	line-height:25px;
+	font-size:18px;
+}
+
+.markting .markting-data button{
+	padding:15px 30px;
+	background-color:
+	whitesmoke;
+	color:#004a39;
+	font-weight:bold;
+}
+
+/* marketing css end from here */
+
+/* services css starts from here  */
+
+.service{
+	height:600px;
+	width:100%;
+}
+
+.service .service-row1{
+	height:100px;
+	width:100%;
+}
+
+.service .service-row1 h2{
+	font-size:40px;
+	color:#004a39;
+	text-align:center;
+}
+
+.service .service-row2{
+	height:500px;
+	width:100%;
+}
+
+.service .service-row2 .service-content{
+	height:100%;
+	width:90%;
+	margin:0 auto;
+}
+
+.service .service-row2 .service-content .inner-service{
+	height:100%;
+	width:33%;
+	text-align:center;
+}
+
+.service .service-row2 .service-content .inner-service img{
+	width:90%;	
+}
+
+.service .service-row2 .service-content .inner-service h4{
+	font-size:30px;
+}
+
+.service .service-row2 .service-content .inner-service p{
+	margin:10px 10px;
+	font-size:20px;
+}
+
+.service .service-row2 .service-content .inner-service button{
+	padding:15px 30px;
+	background-color:
+	#004a39;
+	color:whitesmoke;
+	font-weight:bold;
+}
+
+/* service css ends here */
+
+/* container css start here */
+.container{
+	height:70vh;
+	width:100%;
+}
+.container .container1{
+	background-color:#ffefd8;
+	/* text-align:center; */
+	padding-left:35px;
+}
+
+.container .container1 h2{
+	font-size:35px;
+	color:#004a39;
+}
+.container .container1 p{
+	line-height:25px;
+	margin: 13px 0px;	
+}
+.container .container1 ul{
+	font-size:16px;
+
+}
+.container .container1 button{
+	padding:14px 34px;
+	background-color:
+	#004a39;
+	color:whitesmoke;
+	margin: 18px 0px;	
+}
+.container .picture{
+	height:100%;
+	width:50%;
+}
+.container .picture img{
+	height:101%;
+	width:100%;
+}
+.power{
+	height:400px;
+	width:100%;
+	background-color:#004a39;
+	color:whitesmoke;
+	text-align:center;
+}
+.power .power1{
+	height:85px;
+	width:30px;
+	font-size:31px;
+	padding-top:20px;
+	font-weight:bold;
+	
+	
+}
+.power .power2{
+	height:50px;
+	width:30px;
+}
+.power .power2 img{
+	height:80px;
+	width:100px;
+	border-radius:50%;
+	margin-bottom:-24px;
+}
+.power .power4 p{
+	line-height:30px;
+	font-size:16px;
+}
+/* story part start here */
+.story{
+	height:300px;
+	width:100%;
+	background-color:
+	#ffefd8;
+}
+.story .story-row1{
+	height:100px;
+	width:100%;
+}
+.story .story-row1 h2{
+	font-size:40px;
+	color:#004a39;
+	text-align:center;
+	padding-top:40px;
+}
+.story .story-row2{
+	height:500px;
+	width:100%;
+}
+.story .story-row2 .story-row3{
+	height:50%;
+	width:80%;
+	margin:0 auto;
+}
+.story .story-row2 .story-row3 .inner-story{
+	height:100%;
+	width:30%;
+	text-align:center;	
+}
+.story .story-row2 .story-row3 .inner-story img{
+	width:110px;
+	padding-bottom:20px;
+}
+.story .story-row2 .story-row3 .inner-story h4{
+	font-size:25px;	
+}
+.story .story-row2 .story-row3 .inner-story p{
+	margin:10px 10px;
+	font-size:18px;
+}
+/* story part over here */
+/* last part start here */
+.last{
+	height:80vh;
+	width:100%;
+	
+}
+.last .last-part1{
+	height:100%;
+	width:50%;
+}
+.last .last-part1 img{
+	height:100%;
+	width:100%;
+}
+.last .last-part1 .last-part2{
+	height:100%;
+	width:50%;
+	margin:0 auto;
+	padding-left:120px;
+	
+}
+.last .last-part1 .last-part2 h2{
+	font-size:50px;
+	color:#004a39;
+	
+}
+.last .last-part1 .last-part2 h4{
+	font-size:20px;
+	padding-top:40px;
+		
+}
+.last .last-part1 .last-part2 button
+{
+	padding:15px 40px;
+	background-color:#004a39;
+	color:whitesmoke;
+	font-weight:bold;
+	margin-top:40px;
+}
+	
